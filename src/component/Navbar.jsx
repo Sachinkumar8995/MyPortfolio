@@ -68,7 +68,7 @@ const Navbar = () => {
 
     return (
         <div className=''>
-            <nav className={`fixed top-0 left-0 w-full flex items-center justify-between px-6 py-4 z-50 transition-transform duration-300 ${visible ? "translat-y-0" : "-translate-y-full"}`}>
+            <nav className={`fixed top-0 left-0 w-full flex items-center justify-between px-6 py-4 z-50 transition-transform duration-300 ${visible ? "translate-y-0" : "-translate-y-full"}`}>
                 <div className='flex items-center space-x-2'>
                     <img src={Logo} alt="Logo" className='w-10 h-10' />
                     <div className='text-2xl font-bold text-white hidden sm:block'>Sachin</div>

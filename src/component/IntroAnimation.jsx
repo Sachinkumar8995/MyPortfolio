@@ -5,8 +5,7 @@ const IntroAnimation = ({ onFinish }) => {
     const greetings = useMemo(() => [
         "Hello", "नमस्ते", "Hola", "Bonjour",
       "Ciao", "Olá", "Здравствуйте",
-      "Merhaba", "Γειά", "Hej",
-        "こんにちは", "안녕하세요", "مرحبا"
+      "Merhaba",
     ], []);
     const [index, setIndex] = useState(0);
     const [visible, setVisible] = useState(true);

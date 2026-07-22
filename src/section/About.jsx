@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
-import m2 from "../assets/m2.png";
+import m2 from "../assets/m2.PNG";
 
 export default function About() {
 
   const stats = [
-    { label: "Experience", value: "2+ Years" },
-    { label: "Speciality", value: "Full Stack Developer" },
-    { label: "Focus", value: "Performance & UX" },
-    { label: "Projects", value: "10+" },
+    { label: "Education", value: "B.Tech IT (LPU)" },
+    { label: "Speciality", value: "MERN Stack" },
+    { label: "DSA", value: "350+ Solved" },
+    { label: "Projects", value: "2+ Full Stack" },
   ];
 
   const glows = [
@@ -69,8 +69,8 @@ export default function About() {
               </p>
 
               <p className="mt-4 text-gray-300 leading-relaxed max-w-2xl">
-                I build modern web applications using React, Node.js and JavaScript.
-                I focus on performance, clean architecture and smooth user experiences.
+                I build modern web applications using React, Node.js, and the MERN stack.
+                I focus on clean architecture, database scaling, and responsive user experiences.
               </p>
 
               {/* Stats */}
@@ -134,9 +134,10 @@ export default function About() {
           </h3>
 
           <p className="text-gray-300 leading-relaxed text-lg">
+            I'm an Information Technology undergraduate at Lovely Professional University.
             I'm a passionate full-stack developer focused on building scalable,
-            user-friendly products. I enjoy solving complex problems,
-            learning new technologies, and turning ideas into real applications.
+            user-friendly products. I enjoy solving complex algorithms,
+            learning new technologies, and turning ideas into real-world applications.
           </p>
 
         </motion.div>

@@ -6,8 +6,8 @@ import avator from '../assets/avator.png'
 
 const socials = [
     {Icon : FaTwitter, label : "X", href: 'https://x.com/SachinKumar9165'},
-    {Icon : FaLinkedin, label : "LinkedIn", href: 'https://www.linkedin.com/in/sachin-kumar-636651298/'},
-    {Icon : FaGithub, label : "GitHub", href: 'https://github.com/Sachinkumar9934'},
+    {Icon : FaLinkedin, label : "LinkedIn", href: 'https://www.linkedin.com/in/sachin-kumar-02'},
+    {Icon : FaGithub, label : "GitHub", href: 'https://github.com/sachinkumar8995'},
 ]
 
 const glowVariants = {
